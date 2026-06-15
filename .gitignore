@@ -2,3 +2,10 @@ node_modules/
 .DS_Store
 materials/
 *.log
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
