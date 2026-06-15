@@ -1,0 +1,562 @@
+[
+  {
+    "summary": "[Core][Entry Exit v2] Integrate with LMS only and deprecate E&E v1",
+    "issueKey": "LT-77755",
+    "issueType": "エピック",
+    "status": "in QA",
+    "assignee": "Anh Dung Trinh",
+    "labels": [
+      "NonFunctional",
+      "Q2_2026_LMS"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Non-functional] [Communication] Centralize FCM notification in Learner App/Web",
+    "issueKey": "LT-86995",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Phuc Chau",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "ERP",
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Core] Email Delivery option for Notification",
+    "issueKey": "LT-89416",
+    "issueType": "エピック",
+    "status": "In Development",
+    "assignee": "Nguyen Dang Khoa",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "ERP",
+      "LMS"
+    ],
+    "partners": [
+      "Koyu"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "ARCH - DEVELOPMENT: Question Feedback:  Import and Export",
+    "issueKey": "LT-96059",
+    "issueType": "エピック",
+    "status": "完了",
+    "assignee": "Thanh Loc Nguyen",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [
+      "Withus"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[CSV] Import Students to 50K rows",
+    "issueKey": "LT-97018",
+    "issueType": "エピック",
+    "status": "In Development",
+    "assignee": "Quang Phuc Ta",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS",
+      "Platform"
+    ],
+    "partners": [
+      "Chuo Kokusai",
+      "Ohzora"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[CSV] Import Parents to 50K rows",
+    "issueKey": "LT-97019",
+    "issueType": "エピック",
+    "status": "In Development",
+    "assignee": "Quang Phuc Ta",
+    "labels": [
+      "Q2_2026_LMS"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS",
+      "Platform"
+    ],
+    "partners": [
+      "Chuo Kokusai",
+      "Ohzora"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Remote School] Customized columns & Add book search in (To-review & QCM LO list)",
+    "issueKey": "LT-97043",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [
+      "Q2_2026_LMS"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [
+      "Chuo Kokusai",
+      "Ohzora"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[OpenAPI][AI Grading] Register Trial Staff Account",
+    "issueKey": "LT-97626",
+    "issueType": "エピック",
+    "status": "In Development",
+    "assignee": "Carlo Israel",
+    "labels": [
+      "Q2_2026_LMS"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS",
+      "Platform"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[LMS 2.0] Integrate with AI marking - Oni Group",
+    "issueKey": "LT-98122",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [
+      "Q2_2026_LMS"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[ERPv2][Curriculum][Aso] Grade Objects connections",
+    "issueKey": "LT-99622",
+    "issueType": "エピック",
+    "status": "Ready for Breakdown",
+    "assignee": "Akash Kandwal",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "記載不要",
+      "internalEN": "Add the auto creation of Grade objects when creating Curriculum objects",
+      "internalJP": "詳細: カリキュラムのオブジェクトを登録同時に、Grade側のオブジェクトを同時に登録でき、マッピングを自動的に維持できます。\n\n利用方法: Manabie Curriculumアプリ ＞ 模試タイプの生徒成績画面で、内申ランク欄が自動でピックリストに切り替わります。Renseikai環境のみ対象。",
+      "remarks": "",
+      "categoryJP": "新機能",
+      "titleJP": "カリキュラムのオブジェクトを登録同時に、Grade側のオブジェクトを同時に登録するフローを追加"
+    }
+  },
+  {
+    "summary": "[ERPv2][Curriculum][Aso] Student Curriuclum assignment and Student Exam automation",
+    "issueKey": "LT-99768",
+    "issueType": "エピック",
+    "status": "Ready for Breakdown",
+    "assignee": "Akash Kandwal",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "Add the flow to assing students to Curriculums via applications",
+      "internalJP": "詳細: 申請データから自動的にカリキュラムを生徒と紐付けるフローを追加\n\n利用方法: 特に設定は不要です。カリキュラムの申請を完了ステータスに切り替えると、自動的に動作します。",
+      "remarks": "",
+      "categoryJP": "機能追加",
+      "titleJP": "申請データから自動的にカリキュラムを生徒と紐付けるフローを追加"
+    }
+  },
+  {
+    "summary": "[Remote school] Support Drawing question type in QCM page",
+    "issueKey": "LT-100768",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [
+      "Q2_2026_LMS"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Remote school] Add last_updated_at & session_id in get learning history API",
+    "issueKey": "LT-100796",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [
+      "q3_2026_lms"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [
+      "Chuo Kokusai",
+      "Ohzora"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Remote school] Switch username/ex_user_id in export learning history CSV based on config",
+    "issueKey": "LT-100818",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [
+      "q3_2026_lms"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [
+      "Chuo Kokusai",
+      "Ohzora"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[BO] Default Rows & Intervals per Page, Moving Selection to Top of Table, Min/Max Rows",
+    "issueKey": "LT-101551",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Remote school] Update export learning history CSV",
+    "issueKey": "LT-101573",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [
+      "q3_2026_lms"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [
+      "Ohzora"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Riso] Core | Lesson Publish Notifications to Teachers",
+    "issueKey": "LT-101725",
+    "issueType": "エピック",
+    "status": "In Development",
+    "assignee": "",
+    "labels": [
+      "Q3_2026_Scheduling",
+      "Riso_P2"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [],
+    "partners": [
+      "Riso"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[ME] Events for Learner App on GA - Phase 1",
+    "issueKey": "LT-101784",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Remote School] Bulk Mark Restriction Based on Course <> Staff Association",
+    "issueKey": "LT-101789",
+    "issueType": "エピック",
+    "status": "Ready for QA",
+    "assignee": "Diem Quynh Vu",
+    "labels": [
+      "Q2_2026_LMS"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "ARCH - DEPLOYMENT: AI Marking Updating Individual Marking Screen with Rubrics Settings",
+    "issueKey": "LT-101934",
+    "issueType": "エピック",
+    "status": "Ready for Release",
+    "assignee": "Minh Thao Nguyen",
+    "labels": [
+      "Q2_2026_LMS"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "ARCH - DEPLOYMENT: AI Marking Cached tokens",
+    "issueKey": "LT-103138",
+    "issueType": "エピック",
+    "status": "In Product Refinement",
+    "assignee": "Minh Thao Nguyen",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "ARCH - DEPLOYMENT: AI Marking Block Rubrics Generation for MCQ, FIB and Ordering Question",
+    "issueKey": "LT-103139",
+    "issueType": "エピック",
+    "status": "In Product Refinement",
+    "assignee": "Minh Thao Nguyen",
+    "labels": [],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "AI",
+      "LMS"
+    ],
+    "partners": [],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  },
+  {
+    "summary": "[Core] Configure display of Messages tab in Student App per tenant",
+    "issueKey": "LT-103222",
+    "issueType": "エピック",
+    "status": "Ready for Development",
+    "assignee": "Linh Tran",
+    "labels": [
+      "Q3_2026_Communication"
+    ],
+    "deployedPreProd": "",
+    "deployedStaging": "",
+    "systems": [
+      "ERP",
+      "LMS"
+    ],
+    "partners": [
+      "Koyu"
+    ],
+    "releaseNote": {
+      "externalJP": "",
+      "internalEN": "",
+      "internalJP": "",
+      "remarks": "",
+      "categoryJP": "",
+      "titleJP": ""
+    }
+  }
+]

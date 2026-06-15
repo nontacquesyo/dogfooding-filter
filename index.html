@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FY26 LMS PS ドッグフーディング項目をステップバイステップに絞り込むツール">
+  <title>🐕 Dogfooding Filter — FY26 LMS PS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐕</text></svg>">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+  <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="ライト/ダーク切替">☀</button>
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const btn = document.getElementById('theme-toggle');
+      if (html.getAttribute('data-theme') === 'light') {
+        html.removeAttribute('data-theme');
+        btn.textContent = '☀';
+        localStorage.setItem('theme', 'dark');
+      } else {
+        html.setAttribute('data-theme', 'light');
+        btn.textContent = '☾';
+        localStorage.setItem('theme', 'light');
+      }
+    }
+    // Restore saved preference
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+      document.addEventListener('DOMContentLoaded', () => {
+        document.getElementById('theme-toggle').textContent = '☾';
+      });
+    }
+  </script>
+  <div class="app-container">
+    <!-- Title -->
+    <header class="app-header" id="app-header"></header>
+
+    <!-- File Upload -->
+    <div class="file-upload-section" id="file-upload-section">
+      <div class="upload-box" id="upload-box">
+        <div class="upload-row">
+          <span class="upload-label">CSV</span>
+          <span class="upload-text">Jira CSVをドロップ、または</span>
+          <button class="upload-select-btn" onclick="document.getElementById('csv-input').click()">ファイルを選択</button>
+          <input type="file" id="csv-input" accept=".csv" style="display:none">
+          <span class="upload-status" id="upload-status"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-bar" id="stats-bar"></div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container" id="progress-container"></div>
+
+    <!-- Decision Steps -->
+    <div class="decision-steps" id="decision-steps"></div>
+
+    <!-- Reset -->
+    <div class="reset-container" id="reset-container"></div>
+
+    <!-- Results -->
+    <section class="results-section" id="results-section"></section>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/csv-parser.js"></script>
+  <script src="js/tree.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
